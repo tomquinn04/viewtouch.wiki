@@ -12,3 +12,8 @@ sudo chmod -R o+rw /usr/viewtouch &&
 sudo passwd viewtouch
 ```
 
+download fonts from http://viewtouch.com/vt_fonts/ into /usr/viewtouch/fonts
+```shell
+xset +fp /usr/viewtouch/fonts/ &
+xset fp rehash &
+```
