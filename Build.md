@@ -1,12 +1,12 @@
 Build instructions
 
 ```shell
-sudo apt update && sudo apt install g++ xorg-dev xfonts-base libmotif-dev libfreetype6-dev libcurlpp-dev libcurl4-gnutls-dev make cmake git xwit tzdata -y
-sudo useradd viewtouch
-sudo usermod -aG sudo viewtouch
-sudo mkdir /usr/viewtouch
-sudo chown -R viewtouch:viewtouch /usr/viewtouch
-sudo chmod -R o+rw /usr/viewtouch
+sudo apt update && sudo apt install g++ xorg-dev xfonts-base libmotif-dev libfreetype6-dev libcurlpp-dev libcurl4-gnutls-dev make cmake git xwit tzdata -y && 
+sudo useradd viewtouch && 
+sudo usermod -aG sudo viewtouch && 
+sudo mkdir /usr/viewtouch && 
+sudo chown -R viewtouch:viewtouch /usr/viewtouch && 
+sudo chmod -R o+rw /usr/viewtouch &&
 sudo passwd viewtouch
 ```
 
